@@ -1,0 +1,7 @@
+[
+  { "id": 1, "name":"Frontline Eduhub","location": "Hyderabad", "industry":"IT"},
+  { "id": 2, "name": "TCS", "location": "Hyderabad", "industry": "IT" },
+  { "id": 3, "name": "Infosys", "location": "Bangalore", "industry": "IT" },
+  { "id": 4, "name": "Reliance", "location": "Mumbai", "industry": "Energy" }
+    
+]
